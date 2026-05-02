@@ -121,7 +121,7 @@ function App() {
             {loading ? (
               <Loader2 className="animate-spin" size={18} />
             ) : (
-              "Ask AI"
+              "Ask Question"
             )}
           </button>
         </div>
